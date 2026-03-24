@@ -1,0 +1,33 @@
+# Virtual environment
+venv310/
+venv/
+.env
+
+# Model weights (too large for GitHub)
+models/
+offload/
+
+# Generated audio outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# HuggingFace cache
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

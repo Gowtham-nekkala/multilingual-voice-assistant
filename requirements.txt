@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+transformers
+accelerate
+peft
+bitsandbytes
+SpeechRecognition
+gtts
+langdetect
+lingua-language-detector
+deep-translator
+pydub
+noisereduce
+numpy
+scipy
+sounddevice
